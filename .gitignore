@@ -3,9 +3,16 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .venv/
+node_modules/
+templates/**/node_modules/
+templates/**/out/
+templates/**/public/
 work/
 out/
+deliverables/
 *.mp4
+*.webm
 *.wav
 *.mp3
 *.srt
+*.log
